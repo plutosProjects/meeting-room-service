@@ -143,9 +143,9 @@ ruff check .
 - Автоматические тесты pytest.
 - Проверка качества кода Ruff.
 
-Ссылка на неудачный запуск Actions в PR: [добавить ссылку]
+Ссылка на неудачный запуск Actions в PR: https://github.com/plutosProjects/meeting-room-service/actions/runs/51958667095
 
-Ссылка на успешный запуск Actions в том же PR: [добавить ссылку]
+Ссылка на успешный запуск Actions в том же PR: https://github.com/plutosProjects/meeting-room-service/actions/runs/51958774467
 
 ## Используемые технологии
 
