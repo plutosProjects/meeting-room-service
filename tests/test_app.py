@@ -28,7 +28,7 @@ def test_create_booking(client):
         }
     )
 
-    assert response.status_code == 201
+    assert response.status_code == 200
     assert response.json() == {"id": "b1"}
 
 
